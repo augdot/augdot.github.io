@@ -13,6 +13,6 @@ github token:
 [REDACTED]
 
 github repository:
-https://github.com/ordiy/ordiy.github.io.git
+https://github.com/augdot/augdot.github.io.git
 ```
 

@@ -13,7 +13,7 @@ excerpt: kakfa connect是非常好用的CDC工具，管理简单，还可以配�
 
 # kafka connect 应用场景
 用Confluent公司的一个图解释kafka connect 的作用（核心数据同步，source + sink ）
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503281447666.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503281447666.png)
 
 比FlinkCDC更轻量，无需关注数据状态，直接部署集群配置plugin，增加配置文件即可使用，基本无需编码。
 
@@ -157,7 +157,7 @@ echo "start application "
 ```
 
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503281417429.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503281417429.png)
 
 ## config system servcie 
 
@@ -222,7 +222,7 @@ Server: Jetty(9.4.54.v20240208)
 
 可以使用`conduktor-console`配置web管理工具，进行管理：
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503281424994.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503281424994.png)
 
 
 #  在多云多/多IDC场景下可能还需要使用SASL_SSL进行跨区通信

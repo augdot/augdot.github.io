@@ -24,4 +24,4 @@ permalink: /404.html
 	found
 404
 ```
-[back home](https://ordiy.github.io)
+[back home](https://augdot.github.io)

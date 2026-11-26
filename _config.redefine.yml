@@ -11,13 +11,13 @@
 # Docs: https://redefine-docs.ohevan.com/basic/info
 info:
   # Site title
-  title: Ordiy's Blog
+  title: Augdot's Blog
   # Site subtitle
   subtitle: Redefine Your Hexo Journey.
   # Author name
-  author: Ordiy
+  author: Augdot
   # Site URL
-  url: https://ordiy.github.io
+  url: https://augdot.github.io
 # BASIC INFORMATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 # NAVIGATION BAR >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start

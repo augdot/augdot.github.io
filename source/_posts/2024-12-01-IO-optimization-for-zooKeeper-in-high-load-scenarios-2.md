@@ -26,7 +26,7 @@ Disk IO: 10K IPOS
 
 - 遇到的问题
  Zookeeper节点的Disk I/O Utilization 一直在升高，已经接近80%, 需要进行优化
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503261736315.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503261736315.png)
 
 - 事务snapshot log file 
 
@@ -73,7 +73,7 @@ dataDir=/data0/zookeeper-data/
 dataLogDir=/data1/zookeeper-data/txnlog/
 ```
 关于dataDir与dataLogDir，官方文档的说明
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503261814361.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503261814361.png)
 
 https://zookeeper.apache.org/doc/r3.1.2/zookeeperAdmin.html
 
@@ -112,4 +112,4 @@ mv /data0/zookeeper-data/version-2/log.* /data1/zookeeper-data/txnlog/version-2/
 sudo systemctl start zookeeper.service && tail -f /data/zookeeper-bin/logs/zookeeper.log 
 
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503261936833.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503261936833.png)

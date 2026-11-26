@@ -55,7 +55,7 @@ OpenCode 最强大的地方在于它是一个“中立”的框架，可以与�
 
 在本地硬件支持下，Gemma 4-26b 可以实现惊人的 **170 tokens/s** 输出速度，彻底解决云端 API 的频率限制和成本问题。
 
-![Gemma 4 本地部署速度测试](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2026/20260416184701201.png)
+![Gemma 4 本地部署速度测试](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2026/20260416184701201.png)
 
 ---
 

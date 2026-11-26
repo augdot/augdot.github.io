@@ -36,7 +36,7 @@ hbase hbck -j ~ s/hbase-operator-tools-1.2.0/hbase-hbck2/hbase-hbck2-1.2.0.jar -
 
 
 解决 RIT blocking 
-![image|700](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20230303165746.png)
+![image|700](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20230303165746.png)
 
 HMaster 日志：
 ```js
@@ -180,7 +180,7 @@ cat tmp_txt_p6.txt  | grep "CLOSED"
 
 ## lock 
 lock 解决
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20230506213532.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20230506213532.png)
 
 ```shell
 hbase --config ../data-sync-dispatcher-nj-ods-2-tx-emr/config/emr-ssd-hbase  hbck -j ~/hbase-operator-tools-1.2.0/hbase-hbck2/hbase-hbck2-1.2.0.jar bypass -r  2277

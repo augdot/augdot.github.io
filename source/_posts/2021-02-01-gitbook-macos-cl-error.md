@@ -105,14 +105,14 @@ internal/streams/readable.js:630
             ^
 TypeError: Cannot read property 'pipes' of undefined
     at ReadStream.Readable.pipe (internal/streams/readable.js:630:13)
-    at /Users/ordiy/.gitbook/versions/3.2.3/node_modules/cpr/lib/index.js:163:22
+    at /Users/augdot/.gitbook/versions/3.2.3/node_modules/cpr/lib/index.js:163:22
     at callback (/usr/local/lib/node_modules/gitbook-cli/node_modules/npm/node_modules/graceful-fs/polyfills.js:299:20)
     at FSReqCallback.oncomplete (fs.js:192:21)
 ➜  isun-blog-book git:(master) ✗ gitbook serve  --lrport 13244 --port 4002 book-blog
 ➜  isun-blog-book git:(master) ✗ npm install cpr
-npm WARN saveError ENOENT: no such file or directory, open '/opt/ordiy/px03-private-project/isun-blog-book/package.json'
+npm WARN saveError ENOENT: no such file or directory, open '/opt/augdot/px03-private-project/isun-blog-book/package.json'
 npm notice created a lockfile as package-lock.json. You should commit this file.
-npm WARN enoent ENOENT: no such file or directory, open '/opt/ordiy/px03-private-project/isun-blog-book/package.json'
+npm WARN enoent ENOENT: no such file or directory, open '/opt/augdot/px03-private-project/isun-blog-book/package.json'
 npm WARN isun-blog-book No description
 npm WARN isun-blog-book No repository field.
 npm WARN isun-blog-book No README data

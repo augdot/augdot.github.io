@@ -40,7 +40,7 @@ seen config.
 
 
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024202502111454023.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024202502111454023.png)
 
 
 # desc 

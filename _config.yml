@@ -83,12 +83,12 @@ minify: true
 
 
 #===
-url: https://ordiy.github.io/
+url: https://augdot.github.io/
 root: /
 
-title:  Ordiy's Blog
-author: Ordiy
-#keywords: "Ordiy Blog"
+title:  Augdot's Blog
+author: Augdot
+#keywords: "Augdot Blog"
 
 language:
   - en
@@ -114,7 +114,7 @@ category_generator:
 
 deploy:
   type: git
-  repo: https://github.com/ordiy/ordiy.github.io.git
+  repo: https://github.com/augdot/augdot.github.io.git
   branch: gh-pages
   message: "Updated: {{ now('YYYY-MM-DD HH:mm:ss') }}"
 
@@ -142,7 +142,7 @@ permalink_defaults:
 
 ##next theme config
 social:
-  GitHub: https://github.com/ordiy || fab fa-github
+  GitHub: https://github.com/augdot || fab fa-github
   E-Mail: mailto:chenpx1224@gmail.com || fa fa-envelope
 
 mediumzoom: false

@@ -89,4 +89,4 @@ spark-shell >
         ssc.start()             // Start the computation
 
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20231213191015.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20231213191015.png)

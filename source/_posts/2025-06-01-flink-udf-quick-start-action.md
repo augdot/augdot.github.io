@@ -44,7 +44,7 @@ bash -c 'cat > pom.xml << EOF
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>io.github.ordiy.flink.udf</groupId>
+  <groupId>io.github.augdot.flink.udf</groupId>
   <artifactId>flink-udf-java-quickstarter</artifactId>
  <version>1.0.1</version>
 <packaging>maven-archetype</packaging>
@@ -200,10 +200,10 @@ vim  src/main/resources/archetype-resources/pom.xml
 ```
 
 - 此时整个project 目录结构：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202507241046943.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202507241046943.png)
 
 ## install to local maven repository 
-这一步很重要，如果不执行`mvn archetype:generate    -DarchetypeGroupId=io.github.ordiy.flink.udf  `  无法找到对应的project , 而导致failed.
+这一步很重要，如果不执行`mvn archetype:generate    -DarchetypeGroupId=io.github.augdot.flink.udf  `  无法找到对应的project , 而导致failed.
 
 ```shell
 mvn install 
@@ -217,7 +217,7 @@ mvn install
 cd ../
 
 mvn archetype:generate                                  \
-  -DarchetypeGroupId=io.github.ordiy.flink.udf                \
+  -DarchetypeGroupId=io.github.augdot.flink.udf                \
   -DarchetypeArtifactId=flink-udf-java-quickstarter         \
   -DarchetypeVersion=1.0.1                \
   -DgroupId=com.xxx.data.flink \

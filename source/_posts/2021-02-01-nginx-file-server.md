@@ -15,7 +15,7 @@ excerpt: 基于HTTP协议搭建一个简单的内网文件服务器，方便公�
 # 需求
 
 在内网建一个文件服务器，需要示意图如下：    
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210329185845.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210329185845.png)
 
 
 实现需求，可行的组件:
@@ -130,13 +130,13 @@ systemctl status nginx
 curl -XGET "http://127.0.0.1:80'
 ```
 文件服务搭建完毕。如下图：   
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210329191803.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210329191803.png)
 
 
 ## 提升IO性能
 由于大并发的大文件下载，磁盘IO会最先成为瓶颈。所以这里对IO进行优化，增加aio 和 sendfile tcp_nopush tcp_nodelay 用以提升IO性能.
 以下载一个10G文件为例子，从实际测试效果对比看，磁盘的IO压力的下降了很多，如下图：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210330180829.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210330180829.png)
 
 按照官网的[Thread Pools in NGINX Boost Performance 9x!](https://www.nginx.com/blog/thread-pools-boost-performance-9x/),性能可以提升9倍。
 AIO配置说明，参照 [nginx aio ](http://nginx.org/en/docs/http/ngx_http_core_module.html#aio).

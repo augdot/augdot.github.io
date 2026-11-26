@@ -13,7 +13,7 @@ layout: post
 # 现状 
 
 Clickhouse system.query_log 表占用的空间异常。(Clickhouse system.query_log表 使用的是MergeTree Engine , 实际存储容量= clickhose_node数量 * 203G)占用了800G左右的Disk容量：
-![300](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503281624629.png)
+![300](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503281624629.png)
 
 - 导致问题的原因：
  insert log 被写入了该表
@@ -162,7 +162,7 @@ WHERE
 limit 10  ;
 
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503281604405.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503281604405.png)
 
 
 # 参考

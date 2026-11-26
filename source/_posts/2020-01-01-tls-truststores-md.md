@@ -15,7 +15,7 @@ excerpt: 通过TLS实现端对端的加密场景的实现过程及原理
 一个HTTP2通信加密加密需求。
 
 - 网络场景：  
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200731154733.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200731154733.png)
 
 - 通信协议：
 ```
@@ -23,7 +23,7 @@ HTTP/2 + TLS1.3/TLS1.2(同时支持)
 ```
 
 - CA证书签发及TLS握手过程示意图：  
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200805114352.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200805114352.png)
 
 
 
@@ -305,7 +305,7 @@ rsakey.pem
 
 
 #### 程序实现示例
-以`netty`示例信息，如需获取源代码(https://github.com/ordiy/demo-project/tree/master/test-http2-tls)
+以`netty`示例信息，如需获取源代码(https://github.com/augdot/demo-project/tree/master/test-http2-tls)
 - server http2
 ```` Java
     static {

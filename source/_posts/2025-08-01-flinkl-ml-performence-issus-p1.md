@@ -16,7 +16,7 @@ date: 2025-10-01 00:00:00
 
 # 遇到的问题
 FlinkML会将向量计算转换为Flink算子执行计算，如下图:
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202509221902287.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202509221902287.png)
 
 
 在特征简单的情况下是可以的，但是类似于广告欺诈等场景，feature会很多(高维度），然后Flink算子执行向量计算就会成为瓶颈（性能瓶颈）。
@@ -29,7 +29,7 @@ FlinkML --> flink stream 算子
 ```
 
 任务占用的Flink Slot：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202509221921631.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202509221921631.png)
 
 
 任务项目代码:

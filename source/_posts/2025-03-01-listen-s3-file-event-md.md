@@ -17,7 +17,7 @@ Create S3 EventNotification ---> file_metadata_info --> AWS SQS Queue ---> SQS m
                                              
 ```
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503311823105.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503311823105.png)
 
 # 技术实现
 

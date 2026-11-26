@@ -18,7 +18,7 @@ date: 2021-04-22 14:06:36
 > interactive data analytics and collaborative documents with SQL, Scala and more.
 
 Architecture: 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220413162146.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220413162146.png)
 *图片@apache zeppelin*
 
 
@@ -78,7 +78,7 @@ EOF
 
 
 interperter增加 interpreter
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210425115420.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210425115420.png)
 
 ```
 default.url: 	jdbc:mysql://172.17.8.85:3306/
@@ -91,7 +91,7 @@ Dependencies:
 mysql:mysql-connector-java:5.1.49	
 ```
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210425120338.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210425120338.png)
 
 
 - interpreter 命令
@@ -119,7 +119,7 @@ select tab2.user_name,count(*) as auth_obj_num from  tb_dp_hero_auth_info as tab
 
 ```
 分析用户的授权对象个数：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210425143319.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210425143319.png)
 
 
 # nginx proxy 代理
@@ -176,7 +176,7 @@ cp ../opt/flink-sql-client-1.17.2.jar ./
 
 ```
 效果：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202506091626385.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202506091626385.png)
 
 
 # 参考文章

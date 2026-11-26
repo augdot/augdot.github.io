@@ -14,7 +14,7 @@ categories:
 
 # 背景
 Clickhouse Disk 存储每周增加5%，预计现有存储资源在2个月内将告急。需要进行存储扩容，综合对比EBS于S3的存储价格，使用S3是EBS存储成本的10%。
-<img src="https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202504171144252.png" width="60%" height="60%">
+<img src="https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202504171144252.png" width="60%" height="60%">
 
 ```js
 Clickhouse version： 24.8
@@ -26,12 +26,12 @@ Clickhouse version： 24.8
 # 架构
 ## 架构设计
 引入S3 对象存储，用于存储冷数据(数据不再修改，低频次查询）。 本地Nvme SSD存储热数据、S3 Cache、S3 metadata，或需要高性能的查询数据（比如字典表等）。
-<img src="https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202504161605250.png" width="60%" height="60%">
+<img src="https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202504161605250.png" width="60%" height="60%">
 
 ## S3数据存储安全评估：
  数据的data.bin 需要元数据才能解析到真实存储的数据，单独得到S3上的文件无法从中读取数据，如下：
  `./clickhouse local --query="SELECT * FROM file('/home/joe/ck_test_data_bin.bin',RawBLOB)" | head -10 `
- <img src="https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202504171343444.png" width="60%" height="60%">
+ <img src="https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202504171343444.png" width="60%" height="60%">
 (元数据与数据编码后的内容分开存储， 元数据存储在本地Disk /var/lib/clickhouse/disks/s3/）
 
 
@@ -311,10 +311,10 @@ select * from random_table_s3_only_v2_node1 limit 10
 ```
 配置S3 cache 之后，查询S3上的数据，会临时被缓存到本地（LRU）
 
- <img src="https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202504171349220.png" width="60%" height="60%" style="align: left;">
+ <img src="https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202504171349220.png" width="60%" height="60%" style="align: left;">
 S3 的文件映射到本地Cache:   
 `ls /var/lib/clickhouse/disks/s3_cache/*`  
-<img src="https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202504171350837.png" width="60%" height="60%">
+<img src="https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202504171350837.png" width="60%" height="60%">
 
 
 - 查询对比

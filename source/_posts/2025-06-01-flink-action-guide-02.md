@@ -26,7 +26,7 @@ categories:
 [ERROR] Could not execute SQL statement. Reason:
 java.lang.ClassNotFoundException: org.apache.kafka.clients.consumer.OffsetResetStrategy
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202507091045492.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202507091045492.png)
 
 
 ## flink run 时引入多个jar package 

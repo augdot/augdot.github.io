@@ -18,7 +18,7 @@ categories:
   以数据为中心的管道 ：Connect 使用有意义的数据抽象将数据拉取或推送到 Kafka。
   灵活性和可扩展性 ：在单个节点（独立）或扩展到组织范围的服务（分布式）上连接流式和面向批处理的系统。
   可重用性和可扩展性 ：Connect 利用现有连接器或扩展它们以满足您的需求，并缩短生产时间。
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202507101946194.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202507101946194.png)
 
 
 #  source Connectors

@@ -115,10 +115,10 @@ sudo systemctl  status nginx
 
 # 效果
 拦截窗：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503271744641.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503271744641.png)
 
 浏览器session 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503271749713.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503271749713.png)
 
 
 # 其它

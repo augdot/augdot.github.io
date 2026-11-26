@@ -32,11 +32,11 @@ VM.Standard.A1.Flex	 --> (OCPU is 1 core of an Altra processor)   7nm
 ```
 - 配置参数：
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202504271112180.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202504271112180.png)
 
 - Altra 芯片架构（ARMV8 架构 +  N1技术 + 自研扩展技术）
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202504271113033.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202504271113033.png)
 
 - AmpereComputing 白皮书资料
 [AmpereOne_Efficiency_White_Paper_3bc51280f9.pdf](https://amperecomputing.com/assets/AmpereOne_Efficiency_White_Paper_3bc51280f9.pdf)
@@ -225,7 +225,7 @@ Vulnerabilities:
 
 ## Google TPU
 一个特点是：添加了VPU单元，在处理CNN, Transformer模型上做了很多优化
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202507281415412.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202507281415412.png)
 
 
 ## 对比组 AMD X86 (AMD EPYC 7J13)
@@ -597,7 +597,7 @@ This content is only supported in a Feishu Docs
 从总体上看基于ARM N1/N2架构的ARM CPU 服务器在云上的大规模应用以及持续迭代，证明了ARM CPU在Cloud上大规模部署有其性能、经济优势可定制化的灵活性(Google TPU)。随着AI时代带来的巨大算力需求，低成本兼具灵活性的ARM CPU会有更多、更广泛的使用场景。
 
 * Wittich 希望人们习惯于思考这三种架构之间的差异，并制作了这张图表，展示了上述运行Stress-ng 负载生成器的服务器平台各自的可扩展性。下图绘制了每个系统中核心数（对于 Altra）或线程数（对于 Epyc 或 Xeon SP）逐个递增至最大时相对性能的变化。*
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202505141149507.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202505141149507.png)
 *参考： https://wiki.ubuntu.com/Kernel/Reference/stress-ng*
 
 
@@ -616,4 +616,4 @@ https://openjdk.org/jeps/237
 https://www.nextplatform.com/2022/05/27/ampere-roadmap-has-four-future-ARM-server-chips/
 
 - ARM 公司 CPU 系列参考：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202506271157428.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202506271157428.png)

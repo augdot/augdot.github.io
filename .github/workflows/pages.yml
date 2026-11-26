@@ -68,7 +68,7 @@ jobs:
             echo "Validated $file (${bytes} bytes)"
           done
 
-          if ! grep -q "Ordiy" public/index.html; then
+          if ! grep -q "Augdot" public/index.html; then
             echo "::error file=public/index.html::Homepage is missing the expected site marker"
             exit 1
           fi
@@ -122,7 +122,7 @@ jobs:
 
               if [ "$bytes" -gt 1024 ] \
                 && grep -q '<!DOCTYPE html>' "$response_file" \
-                && grep -q 'Ordiy' "$response_file"; then
+                && grep -q 'Augdot' "$response_file"; then
                 echo "Smoke test passed (${bytes} bytes)"
                 exit 0
               fi

@@ -264,7 +264,7 @@ public class MyUDFKeyValueDict extends ScalarFunction {
 ```SQL 
 # 配置 jar 包到 FLink JobManager 
 
-  CREATE FUNCTION guava_cache_key_value_dict AS 'ordiy.github.io.MyUDFKeyValueDict' ;
+  CREATE FUNCTION guava_cache_key_value_dict AS 'augdot.github.io.MyUDFKeyValueDict' ;
 
 ``` 
 
@@ -272,4 +272,4 @@ public class MyUDFKeyValueDict extends ScalarFunction {
 在其它一些Flink 批处理场景中，可能需要使用Clickhouse作为Source, 需要谨慎使用这种场景，Clickhouse实时数仓CPU可能面临很高的负载，大量从Clickhouse中拉取数据会加剧资源紧张导致系统query 延迟增加。
 
 CPU/IO 资源耗尽导致的QueryFailed:
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024202501241832665.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024202501241832665.png)

@@ -78,9 +78,9 @@ npx hexo clean && npx hexo g
 
 #mkdir ./.deplog_git
 cd ./._deploy_tmp_dir
-cp -r ../public/* ./ordiy.github.io
+cp -r ../public/* ./augdot.github.io
 
-cd ./ordiy.github.io
+cd ./augdot.github.io
 git add .
 git commit -m "update doc"
 proxychains4 git push -u origin gh-pages

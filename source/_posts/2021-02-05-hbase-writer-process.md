@@ -44,12 +44,12 @@ HBase-Client写入数据的Code Demo:
   }
 ```
   这里重点关注`org.apache.hadoop.hbase.client.Put` 对象的数据结构：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210309171923.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210309171923.png)
 `Put`对象的row、列簇、列名、value都被转换为了一个`KeyValue`对象（`KeyValue`对象内是一个由row、列簇、列名、value等拼接成的`byte`类型的数组),`Put`会使用 `protobuf`序列化框架转换为一个的RPC，发送到`HBase-Server`。
 
 - HBase-Server 接收数据的过程
   将写入数据过程抽象为以下阶段：ZK获取metadata, 根据metadata连接到RegionServer获取到此次写入数据的目标RegionServer,向目标RegionServer写数据，目标RegionServer执行IO请求。（这里省略了HBase内部的数据存储过程）。
-  ![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210315113739.jpg)
+  ![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210315113739.jpg)
 
 
 - RegionServer执行IO请求
@@ -60,7 +60,7 @@ HBase-Client写入数据的Code Demo:
 ## HBase基本知识
   补充一些关于HBase数据模型的基本知识，以便于更好的理解这个过程。
 - HBase 逻辑试图
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210308113835.jpeg)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210308113835.jpeg)
 
 - 多维稀疏排序Map
   BigTable论文中称BigTable为"spares,distributed,persistent,multidimensional sort map"。BigTable本质是一个Map结构数据库，HBase亦然，也是一系列KV构成.
@@ -72,11 +72,11 @@ HBase的Map的Key是一个复合键，由rowkey,column,family,qualifiter,type以
 
 - HBase 物理视图
   HBase中数据是按照列簇存储的，即将数据按照列簇分别存储在不通目录中。
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210308115402.jpeg)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210308115402.jpeg)
 
 
 - HBase 体系结构
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210318165242.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210318165242.png)
 
 
 

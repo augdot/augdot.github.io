@@ -103,11 +103,11 @@ public class ScheduleApp {
 
 # 结果
 -  console 日志效果：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_202212161724039.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_202212161724039.png)
 console pattern 配置color 让日志查看更加友好.
 
 - file 日志效果： 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_202212161751172.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_202212161751172.png)
 file pattern 保证了日志个是的统一，便于ELK进行收集.
 
 

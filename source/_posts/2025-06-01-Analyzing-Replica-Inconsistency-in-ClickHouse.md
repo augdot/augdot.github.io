@@ -28,7 +28,7 @@ SELECT
 FROM clusterAllReplicas('my_ch_cluster_name', dev.table_local)
 WHERE unique_id = 'Lhq-xxxx'
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202507101631239.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202507101631239.png)
 
 ### 排查
   分片2的2个副本的数据不一致，说明分片间数据同步有问题。
@@ -50,7 +50,7 @@ SELECT
 FROM clusterAllReplicas(oci_ck_cluster, system.replicas)
 WHERE `table` = 'launcher_events_local'
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202507101652777.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202507101652777.png)
 
 2个副本的zk path不一致:
 `/clickhouse/tables/51724fc0-b8bf-4051-a533-3ad15ba10e23/02`
@@ -233,7 +233,7 @@ select  hostName() AS _name ,`unique_id`
 FROM clusterAllReplicas(oci_ck_cluster, common_shared_db_ods.launcher_events_local)
 WHERE unique_id ='Lhq-kyL-FMp9MPQz8wd8j' ;
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202507101752694.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202507101752694.png)
 
 
 

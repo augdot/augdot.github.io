@@ -13,7 +13,7 @@ date: 2025-03-26 18:08:00
 ---
 
 #  前言
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024202503171827532.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024202503171827532.png)
 **AI模型的训练通常分为预训练（学习通用知识）、后训练（微调和强化学习，例如RLHF）和测试时计算（推理阶段的额外算力）**。
    
 
@@ -80,7 +80,7 @@ LLM 生成对输入提示的快速响应。虽然此过程非常适合获得简�
 -   **搜索**：探索和评估响应的树状结构中存在的多个路径。
 
 训练后方法（如 Best-of-n 采样）也可用于推理过程中的长时间思考，以根据人类偏好或其他目标优化响应。
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024202503191411580.png)`测试时扩展通过分配额外的计算来改进 AI 推理来增强推理，使模型能够有效地解决复杂的多步骤问题.`
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024202503191411580.png)`测试时扩展通过分配额外的计算来改进 AI 推理来增强推理，使模型能够有效地解决复杂的多步骤问题.`
 
 
 ## **测试时扩展如何实现 AI 推理**

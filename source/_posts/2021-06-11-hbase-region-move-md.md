@@ -34,12 +34,12 @@ Table                    (HBase table)
 
 - region move 过程
 Region move 是一个region assign的过程（这里还没找到具体的资料，后续确定了再补充）
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210623181233.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210623181233.png)
 
 - 使用场景
  主要用于RPC 流量和Region都非常多的HBase集群，避免在RegionServer重启时，部分Region不可用的问题。比如需要迁移/增加ZK节点需要重启RegionServer/DataNode等，但是又要保证业务不受影响。
  Client Scan获取Region信息示意图：
- ![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210623180933.png)
+ ![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210623180933.png)
 
 
 # Region move 操作
@@ -90,7 +90,7 @@ hbase shell ～/test.txt > "\${node_name}-before-region-info.txt"
 
 #wget convert jar 
 #这个jar包只解析了HBase1.x 的Region信息
-wget https://github.com/ordiy/study_notes/blob/master/build-cmd-script.jar
+wget https://github.com/augdot/study_notes/blob/master/build-cmd-script.jar
 
 # shell 
 /home/xx/jdk1.8.0_181/bin/java -jar build-cmd-script.jar  ～/\$node_name/\${node_name}-before-region-info.txt \$move_host \$target_host 
@@ -112,7 +112,7 @@ EOF
 
 # 总结
 提前移动Region和不移动Region，本地化率变化对比：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210730154803.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210730154803.png)
 预先move Region，集群的HFile本地化率，更加稳定。
 Region 的状态机变换机制复杂，这里只是进行了一个简要的介绍，侧重在于应用层面。
 

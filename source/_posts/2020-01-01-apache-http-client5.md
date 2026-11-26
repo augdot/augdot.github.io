@@ -361,10 +361,10 @@ public static void main(final String[] args) throws Exception {
 `HttpComponents Core`包含了2种I/O实现，分别是是BIO和NIO。（参照[官方说明](https://hc.apache.org/httpcomponents-core-5.0.x/index.html)）
 NIO是基于[Doug Lea](https://en.wikipedia.org/wiki/Doug_Lea)原子模型的实现的NIO(netty 已经采用Reactor pattern很多年了～～)，关于Doug Lea的这篇文章[Scalable IO in Java - Doug Lea](http://gee.cs.oswego.edu/dl/cpjslides/nio.pdf)
 基本原子线程模型（Doug Lea)：
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200713183251.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200713183251.png)
 
 多线程的原子线程模型（Doug Lea)：
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200713183446.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200713183446.png)
 
 
 

@@ -1491,7 +1491,7 @@ curl -XGET 'http://region_server:port/jmx'
 
  ```
  HBase1.x  VS HBase2.x
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220610185535.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220610185535.png)
 
 
 ### timeLine 监控

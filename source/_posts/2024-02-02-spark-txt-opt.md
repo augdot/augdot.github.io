@@ -130,7 +130,7 @@ bin/spark-submit --class org.example.TestReadTxtFile \
 
 ```
 执行结果：
-![alt text](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20240418191031.png)
+![alt text](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20240418191031.png)
 
 # 文本数据
 https://mirrors.tuna.tsinghua.edu.cn/news/release-logs/

@@ -42,10 +42,10 @@ Network Working Group定义的完整的TLS握手过程：
 
 
 - Wireshark 抓包TLS握手通信过程：
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200731171745.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200731171745.png)
 
 - TLS1.2 TLS握手过程图解：
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200731182242.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200731182242.png)
 注意：在这通信过程中Client的CertificateVerify和服务端CertificateRequest未出现
 
 

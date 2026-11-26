@@ -117,12 +117,12 @@ cat /etc/hadoop/conf/topology_mappings.data | grep "172.18.64.14"
 ## 解决问题
 ### ClouderaManager版本
 如果使用ClouderaManager作为集群管理工具，在新增机器并配置Rack后，需要执行`[Deploy Client Configuration]`更新各个节点的配置信息(包括了topology_mappings),操作示意：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_202209011556718.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_202209011556718.png)
 另外NameNode对`topology_mappings` 有缓存,需要重启`NameNode`才能生效
 
 ### HDP Ambari版本
 使用Ambari管理集群,需要在`Active NameNode`和`Standby NameNode`分别对`HDFS Client`执行`Refresh Configs`.
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_202209011558955.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_202209011558955.png)
 重启主备`NameNode`才能生效,做了Federation 需要逐个进行操作。
 
 ### 社区版本
@@ -133,11 +133,11 @@ cat /etc/hadoop/conf/topology_mappings.data | grep "172.18.64.14"
 # 思考
 ## 导致问题的重要原因是
 `topology_mappings.data` 文件在namenode上未能及时同步导致的,过程示意图:
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_202209011925651.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_202209011925651.png)
 
 ## Hadoop network topology
 Hadoop network topology 是典型的二层网络架构
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_202209011930720.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_202209011930720.png)
 配置Rack Awareness时候（不考虑跨IDC情况）,可以表示为`/{{IDC_HOST}}/{{RACK_ID}}`. 在实际过程中IDC还会分割为不同的可用区,比如IDC5的B01区L02机柜,所以机柜RACK_ID,可能需要将编码调整为B01-L02,完整的`topology_mappings` 可以表示为 `/IDC5/B01-L02`.
 
 

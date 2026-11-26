@@ -37,7 +37,7 @@ https://camel.apache.org/camel-kafka-connector/next/reference/index.html
 
 ## 备注
 默认的轮询是500ms,在数据不密集时，可能产生大量的空轮循，浪费资源，可以适当调大轮询间隔时间，比如2000ms
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202512151401635.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202512151401635.png)
 
 ```js
     // 距离下次轮询所选流还有多少毫秒, 2s 轮循一次

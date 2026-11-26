@@ -115,7 +115,7 @@ ROW                                                                             
 
 ## client `MetaCache`
 在hbase-client(以2.0.0为例）,tableName 于对应的region使用了一个`ConcurrentMap<TableName, ConcurrentNavigableMap<byte[], RegionLocations>>`的数据结构进行存储，值得注意的是`NavigableMap`是继承于SortedMap的接口,可以"获取大于/等于某对象的键值对"、“获取小于/等于某对象的键值对”,很适合用于使用`Row`查询对应的`RegionLocations`。`NavigableMap`使用的数据结构-跳跃表（SkipList)，SkipList示意图：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220323150645.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220323150645.png)
 * 图片来源[wiki]()
 
 

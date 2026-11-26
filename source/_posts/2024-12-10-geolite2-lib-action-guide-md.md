@@ -161,7 +161,7 @@ https://github.com/maxmind/GeoIP2-java
 
 个人使用spring-boot实现的ip-geo-info servcie, 源代码:
 
-https://github.com/ordiy/my-public-repository-collect/tree/main/java-api-service-ip-to-geo-info
+https://github.com/augdot/my-public-repository-collect/tree/main/java-api-service-ip-to-geo-info
 
 特点：
  - 定义异步原子刷新GeoLite2 databaseSet(高QPS场景下 不会因为IP库更新出现 error)

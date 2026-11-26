@@ -25,7 +25,7 @@ QPS 吞吐: PUT 5K QPS , Read 1K QPS
 ## HBase RegionServer 突发异常，并出现了宕机
 
 ### RegionServer 无法处理流量导致 RPC Read/Write流量异常：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220225160713.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220225160713.png)
 
 ### 对RegionServer 进行重启失败，出现异常：
 ```javascript
@@ -119,7 +119,7 @@ done
 
 ## 原因
 HLog文件是有生命周期的,HLog生命周期：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220328095759.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220328095759.png)
 
 默认情况下HBase Master(Active节点)会后台启动一个线程，以`hbase.master.cleaner.interval`(默认1分钟，HDP3 改为了1h间隔)为间隔检查`oldWALs`下所有失效的日志问题，确定是否可以删除。
 确认删除需要达成2个条件：

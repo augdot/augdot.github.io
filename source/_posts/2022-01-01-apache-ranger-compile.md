@@ -26,7 +26,7 @@ wget
 ```
 
 ```javascript
-[ERROR] Failed to execute goal org.apache.rat:apache-rat-plugin:0.11:check (default) on project ranger: Too many files with unapproved license: 1 See RAT report in: /opt/ordiy/compile/apache-ranger-2.1.0/target/rat.txt -> [Help 1]
+[ERROR] Failed to execute goal org.apache.rat:apache-rat-plugin:0.11:check (default) on project ranger: Too many files with unapproved license: 1 See RAT report in: /opt/augdot/compile/apache-ranger-2.1.0/target/rat.txt -> [Help 1]
 [ERROR]
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
 [ERROR] Re-run Maven using the -X switch to enable full debug logging.
@@ -142,9 +142,9 @@ vim pom.xml
 ```
 
 ```javascript
-[INFO] Building tar: /opt/ordiy/compile/apache-ranger-2.1.0/target/ranger-2.1.0-elasticsearch-plugin.tar.gz
+[INFO] Building tar: /opt/augdot/compile/apache-ranger-2.1.0/target/ranger-2.1.0-elasticsearch-plugin.tar.gz
 [WARNING] artifact org.apache.ranger:ranger-distro:tar.gz:elasticsearch-plugin:2.1.0 already attached, replace previous instance
-[INFO] Building jar: /opt/ordiy/compile/apache-ranger-2.1.0/target/ranger-2.1.0-schema-registry-plugin.jar
+[INFO] Building jar: /opt/augdot/compile/apache-ranger-2.1.0/target/ranger-2.1.0-schema-registry-plugin.jar
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
@@ -240,42 +240,42 @@ vim pom.xml
 ll -h ./target
 
 total 1.2G
-drwxr-xr-x 36 ordiy 1.2K Nov  8 21:38 ./
-drwxr-xr-x 73 ordiy 2.3K Nov  8 21:32 ../
--rw-r--r--  1 ordiy   30 Nov  8 21:38 .plxarc
-drwxr-xr-x  3 ordiy   96 Nov  8 20:03 antrun/
-drwxr-xr-x  2 ordiy   64 Nov  8 20:47 archive-tmp/
--rw-r--r--  1 ordiy   87 Nov  8 21:38 checkstyle-cachefile
--rw-r--r--  1 ordiy 9.0K Nov  8 21:38 checkstyle-checker.xml
--rw-r--r--  1 ordiy  20K Nov  8 21:38 checkstyle-header.txt
--rw-r--r--  1 ordiy   81 Nov  8 21:38 checkstyle-result.xml
--rw-r--r--  1 ordiy 1.2K Nov  8 21:38 checkstyle-suppressions.xml
-drwxr-xr-x  3 ordiy   96 Nov  8 20:03 maven-shared-archive-resources/
--rw-r--r--  1 ordiy 282M Nov  8 21:41 ranger-2.1.0-admin.tar.gz
--rw-r--r--  1 ordiy  47M Nov  8 21:41 ranger-2.1.0-atlas-plugin.tar.gz
--rw-r--r--  1 ordiy  31M Nov  8 21:41 ranger-2.1.0-elasticsearch-plugin.tar.gz
--rw-r--r--  1 ordiy  42M Nov  8 21:41 ranger-2.1.0-hbase-plugin.tar.gz
--rw-r--r--  1 ordiy  41M Nov  8 21:41 ranger-2.1.0-hdfs-plugin.tar.gz
--rw-r--r--  1 ordiy  40M Nov  8 21:41 ranger-2.1.0-hive-plugin.tar.gz
--rw-r--r--  1 ordiy  57M Nov  8 21:41 ranger-2.1.0-kafka-plugin.tar.gz
--rw-r--r--  1 ordiy 129M Nov  8 21:41 ranger-2.1.0-kms.tar.gz
--rw-r--r--  1 ordiy  44M Nov  8 21:41 ranger-2.1.0-knox-plugin.tar.gz
--rw-r--r--  1 ordiy  40M Nov  8 21:41 ranger-2.1.0-kylin-plugin.tar.gz
--rw-r--r--  1 ordiy  34K Nov  8 21:41 ranger-2.1.0-migration-util.tar.gz
--rw-r--r--  1 ordiy  47M Nov  8 21:41 ranger-2.1.0-ozone-plugin.tar.gz
--rw-r--r--  1 ordiy  59M Nov  8 21:41 ranger-2.1.0-presto-plugin.tar.gz
--rw-r--r--  1 ordiy  19M Nov  8 21:41 ranger-2.1.0-ranger-tools.tar.gz
--rw-r--r--  1 ordiy 1.4M Nov  8 21:41 ranger-2.1.0-schema-registry-plugin.jar
--rw-r--r--  1 ordiy  40M Nov  8 21:41 ranger-2.1.0-solr-plugin.tar.gz
--rw-r--r--  1 ordiy  37K Nov  8 21:41 ranger-2.1.0-solr_audit_conf.tar.gz
--rw-r--r--  1 ordiy  40M Nov  8 21:41 ranger-2.1.0-sqoop-plugin.tar.gz
--rw-r--r--  1 ordiy 4.3M Nov  8 21:41 ranger-2.1.0-src.tar.gz
--rw-r--r--  1 ordiy  53M Nov  8 21:41 ranger-2.1.0-storm-plugin.tar.gz
--rw-r--r--  1 ordiy  35M Nov  8 21:41 ranger-2.1.0-tagsync.tar.gz
--rw-r--r--  1 ordiy  17M Nov  8 21:41 ranger-2.1.0-usersync.tar.gz
--rw-r--r--  1 ordiy  40M Nov  8 21:41 ranger-2.1.0-yarn-plugin.tar.gz
--rw-r--r--  1 ordiy 179K Nov  8 21:38 rat.txt
--rw-r--r--  1 ordiy    5 Nov  8 21:38 version
+drwxr-xr-x 36 augdot 1.2K Nov  8 21:38 ./
+drwxr-xr-x 73 augdot 2.3K Nov  8 21:32 ../
+-rw-r--r--  1 augdot   30 Nov  8 21:38 .plxarc
+drwxr-xr-x  3 augdot   96 Nov  8 20:03 antrun/
+drwxr-xr-x  2 augdot   64 Nov  8 20:47 archive-tmp/
+-rw-r--r--  1 augdot   87 Nov  8 21:38 checkstyle-cachefile
+-rw-r--r--  1 augdot 9.0K Nov  8 21:38 checkstyle-checker.xml
+-rw-r--r--  1 augdot  20K Nov  8 21:38 checkstyle-header.txt
+-rw-r--r--  1 augdot   81 Nov  8 21:38 checkstyle-result.xml
+-rw-r--r--  1 augdot 1.2K Nov  8 21:38 checkstyle-suppressions.xml
+drwxr-xr-x  3 augdot   96 Nov  8 20:03 maven-shared-archive-resources/
+-rw-r--r--  1 augdot 282M Nov  8 21:41 ranger-2.1.0-admin.tar.gz
+-rw-r--r--  1 augdot  47M Nov  8 21:41 ranger-2.1.0-atlas-plugin.tar.gz
+-rw-r--r--  1 augdot  31M Nov  8 21:41 ranger-2.1.0-elasticsearch-plugin.tar.gz
+-rw-r--r--  1 augdot  42M Nov  8 21:41 ranger-2.1.0-hbase-plugin.tar.gz
+-rw-r--r--  1 augdot  41M Nov  8 21:41 ranger-2.1.0-hdfs-plugin.tar.gz
+-rw-r--r--  1 augdot  40M Nov  8 21:41 ranger-2.1.0-hive-plugin.tar.gz
+-rw-r--r--  1 augdot  57M Nov  8 21:41 ranger-2.1.0-kafka-plugin.tar.gz
+-rw-r--r--  1 augdot 129M Nov  8 21:41 ranger-2.1.0-kms.tar.gz
+-rw-r--r--  1 augdot  44M Nov  8 21:41 ranger-2.1.0-knox-plugin.tar.gz
+-rw-r--r--  1 augdot  40M Nov  8 21:41 ranger-2.1.0-kylin-plugin.tar.gz
+-rw-r--r--  1 augdot  34K Nov  8 21:41 ranger-2.1.0-migration-util.tar.gz
+-rw-r--r--  1 augdot  47M Nov  8 21:41 ranger-2.1.0-ozone-plugin.tar.gz
+-rw-r--r--  1 augdot  59M Nov  8 21:41 ranger-2.1.0-presto-plugin.tar.gz
+-rw-r--r--  1 augdot  19M Nov  8 21:41 ranger-2.1.0-ranger-tools.tar.gz
+-rw-r--r--  1 augdot 1.4M Nov  8 21:41 ranger-2.1.0-schema-registry-plugin.jar
+-rw-r--r--  1 augdot  40M Nov  8 21:41 ranger-2.1.0-solr-plugin.tar.gz
+-rw-r--r--  1 augdot  37K Nov  8 21:41 ranger-2.1.0-solr_audit_conf.tar.gz
+-rw-r--r--  1 augdot  40M Nov  8 21:41 ranger-2.1.0-sqoop-plugin.tar.gz
+-rw-r--r--  1 augdot 4.3M Nov  8 21:41 ranger-2.1.0-src.tar.gz
+-rw-r--r--  1 augdot  53M Nov  8 21:41 ranger-2.1.0-storm-plugin.tar.gz
+-rw-r--r--  1 augdot  35M Nov  8 21:41 ranger-2.1.0-tagsync.tar.gz
+-rw-r--r--  1 augdot  17M Nov  8 21:41 ranger-2.1.0-usersync.tar.gz
+-rw-r--r--  1 augdot  40M Nov  8 21:41 ranger-2.1.0-yarn-plugin.tar.gz
+-rw-r--r--  1 augdot 179K Nov  8 21:38 rat.txt
+-rw-r--r--  1 augdot    5 Nov  8 21:38 version
  ```
 
  # 写在最后

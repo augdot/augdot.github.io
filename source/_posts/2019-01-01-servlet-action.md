@@ -16,7 +16,7 @@ excerpt: 对于日新月异的Web技术来说，Servlet可以说是一个诞生�
 # Instroduction 
 在早期，Web服务器提供对用户请求无动于衷的静态内容。 Java servlet是服务器端程序（在Web服务器内运行），用于处理客户端的请求并返回每个请求的自定义或动态响应。 动态响应可以基于用户的输入（例如，搜索，在线购物，在线交易），其中数据库或其他应用程序或时间敏感数据（例如新闻和股票价格）。
 Java Servlet通常在HTTP协议上运行。HTTP是一种不对称的请求 - 响应协议。 客户端向服务器发送请求消息，服务器返回如图所示的响应消息。
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210712213022.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210712213022.png)
 
 - Server-Side Technologies
 有许多（竞争）服务器端技术可用：基于Java（Servlet，JSP，JSF，Struts，Spring，Hibernate），ASP，PHP，CGI脚本和许多其他技术。
@@ -29,17 +29,17 @@ Containers, 有时称为servlet引擎，是提供servlet功能的WebServer扩展
 Servlet通过Servlet Containers 实现的 Request/Response 范型与Web客户端交互.
 
 - Servlet 的版本历史
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210712212516.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210712212516.png)
 
 - Servlet 过程
-![image](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210712205335.png)
+![image](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210712205335.png)
 
 
 - Servlet Containers Life Cycle
-![image](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210712205423.png)
+![image](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210712205423.png)
 
 - Servlet init/service/destroy 过程
-![image](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210712211431.png)
+![image](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210712211431.png)
 
 # Servlet 组件
 
@@ -60,7 +60,7 @@ HttpSession session = request.getSession(true);
 ```
 
 - Session 过程：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210712213309.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210712213309.png)
 
 ## Spring Web MVC
 Spring Web MVC 是Servlet API上构建的原始Web框架. 主要特性：DispatcherServlet、Filters、Annotated Controllers、Function Endpoints、Web Security、CORS
@@ -70,7 +70,7 @@ ServletContext对象的创建是在服务器启动时完成的
 ServletContext对象的销毁是在服务器关闭时完成的
 
 - ServletContext 与Tomcat Servlet容器的初始化和Request/Response过程
-![image](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210712210858.png)
+![image](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210712210858.png)
 
 
 

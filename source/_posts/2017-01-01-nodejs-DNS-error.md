@@ -75,13 +75,13 @@ ec2-13-250-168-23.ap-southeast-1.compute.amazonaws.com.
 dig @114.114.115.115 api.github.com +trace
 ```
 
-![image](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/img_20_img_20200519094710.png)
+![image](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/img_20_img_20200519094710.png)
 
 
 解析到的`13.250.168.23` 这个IP，实际是不可访问的,`ping `和`telnet `都不通。
 指定DNS`119.29.29.29`进行排查:
 
-![image](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/img_20_img_20200519095335.png)
+![image](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/img_20_img_20200519095335.png)
 
 
 修改本地`hosts` 文件，进行测试，问题修复。

@@ -111,7 +111,7 @@ axes[3].set_xlim(1, 2)
 plt.show()
 ```
 绘图效果
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200714163112.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200714163112.png)
 
 # 参考
 [Scipy Tutorial- 方波傅里叶分解与合成](http://liao.cpython.org/scipytutorial18/)

@@ -31,7 +31,7 @@ net.core.wmem_max=16777216
 net.ipv4.tcp_ rmem=4096 262144 16777216
 net.ipv4.tcp_ Wmem=4096 262144 16777216
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20231212122036.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20231212122036.png)
 
 ## 文件数限制和进程数
 ```shell

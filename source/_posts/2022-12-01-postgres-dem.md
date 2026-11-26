@@ -28,7 +28,7 @@ CREATE DATABASE tsl_employee;
 
 \c tsl_employee 
 ```
-![alt text](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20240418195021.png)
+![alt text](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20240418195021.png)
 
 
 

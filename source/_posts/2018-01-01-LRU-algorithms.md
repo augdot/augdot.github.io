@@ -20,14 +20,14 @@ LRU算法及其实现-以LinkedHashMap为例：
 
 ## LRU 使用`LinkedHashMap`代码实现
 ```java
-package com.github.ordiy.map;
+package com.github.augdot.map;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
 /**
  * 经典的LRU 算法
  *  热点数据缓存
- * @Author:ordiy
+ * @Author:augdot
  */
 public class LRUCache<K,V> extends LinkedHashMap<K,V> {
     private int cacheSize;
@@ -76,7 +76,7 @@ key1=1 hashCode: 3288499 , key2=2 hashCode: 3288497 , key4=4 hashCode: 3288497 ,
 ```
 
 - 过程解析
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200602183106.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200602183106.png)
 
 
 使用`LinkedHashMap`的记录数据顺序、accessOrder、removeEldestEntry特性实现了一个简单的LRU。在分布式场景下，需要使用类似redis,pika等软件进行实现。

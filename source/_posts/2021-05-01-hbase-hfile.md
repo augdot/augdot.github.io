@@ -18,19 +18,19 @@ HFile参考BigTable的SSTable和Hadoop的TFile实现,用于MemStore中数据落�
 # HFile 结构
 ## HFile 逻辑结构
 以HFile V2为例，HFile的逻辑结构：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220330180033.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220330180033.png)
 
 ## HFile 物理结构
 以HFile V2为例，HFile的物理结构：
 HFile各种不同类型的Block构成，在HBase DDL建表语句中的`BLOCKSIZE => '65536'`，表示Block的大小。
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220330160731.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220330160731.png)
 
 虽然HFile的Block Type有多种，但是每个Block的数据结构都是一样的（便于存储，遍历？），Block结构：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220330163133.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220330163133.png)
 又的数据可能会存储在多个HFile Block上。
 
 HFile Block 的BlockType 类型:
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220330163704.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220330163704.png)
 
  
 
@@ -49,7 +49,7 @@ HFile V3与HFile基本相同，只是增加了对cell的标签功能支持，cel
 *注[HFile V3](http://devdoc.net/bigdata/hbase-0.98.7-hadoop1/book/hfilev3.html)
 
 版本逻辑结构对比：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220330155918.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220330155918.png)
 
 
 # HFile 的Block说明
@@ -112,7 +112,7 @@ Delete Family Bloom filter:
 
 ## Data Block
 Data Blocks是存储KeyValue数据，HBase中所有数据都是以KeyValue结构存储在HBase中，内存和磁盘中的Data Block结构：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220330164326.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220330164326.png)
 
 KeyValue由：Key Length, Value Length, Key和Value。其中Key是一个复合结构，由多个部分构成：Rowkey、Column Family、Column Qualifier、TimeStamp以及KeyType。所以，任意的KeyValue都包含Rowkey、Column Family、Column Qualifier（TimeStamp（long类型 8byte/KeyType(枚举）是定长的，占用空间较小），因此这种存储方式比直接存储Value占用更多的存储空间。也是HBase表结构设计时经常强调Rowkey、Column Family以及Column Qualifier尽可能设置短的根本原因。
 
@@ -124,10 +124,10 @@ KeyValue由：Key Length, Value Length, Key和Value。其中Key是一个复合�
 
 - Bloom Index Block
 在存在多个Bloom Filter位数组时候，为了提高效率使用Bloom Index Block来定位不同的位数组。Bloom Index Block内存和逻辑结构：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220330182201.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220330182201.png)
 `Bloom Index Block`的`Bloom Index Entry`的`BlockOffset`是一个指向`Bloom Block`在HFile中的偏移量。
 在实现上由`CompoundBloomFilterBase.java`进行数位组的查找和定位：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220330184840.png)  
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220330184840.png)  
 使用一个二维数组表示多个BloomFilter的多个数位组，以及关联的Block的position：
 ```java
   public static int binarySearch(byte[][] arr, byte[] key, int offset, int length) {

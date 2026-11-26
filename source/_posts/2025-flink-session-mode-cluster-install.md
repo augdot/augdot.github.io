@@ -29,7 +29,7 @@ https://nightlies.apache.org/flink/flink-docs-release-1.17/zh/docs/dev/datastrea
 # Flink 部署 
 
 ## Session mode 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202505121153523.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202505121153523.png)
 
 ###  特征
 
@@ -322,7 +322,7 @@ https://nightlies.apache.org/flink/flink-docs-release-1.17/zh/docs/deployment/fi
 为了启用细粒度的资源管理配置,需要将 cluster.fine-grained-resource-management.enabled 的值设置为 true。
 没有该配置,Flink 运行 job 时并不能按照你指定的资源需求分配 slots,并且 job 会失败抛出异常。
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202505201113101.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202505201113101.png)
 
 
  - 生产环境下，需要对集群进行扩容（增加TaskManger 节点）

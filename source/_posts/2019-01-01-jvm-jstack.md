@@ -26,7 +26,7 @@ excerpt: jdk jstack command used guide
 # 排查出blocking thread id 
 $ top -Hp <<pid>>
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220630195735.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220630195735.png)
 
 ```
 # 将thread id 转换为16进制
@@ -37,7 +37,7 @@ printf "%x\n" 26657
 ```bash
 $ jstack 47377 | grep -20 6821
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220630200326.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220630200326.png)
 
 当`thread`处于`BLOCKED`/`WAITING`需要重点观察。
 

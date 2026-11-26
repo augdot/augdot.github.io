@@ -14,7 +14,7 @@ date: 2023-01-01 00:00:01
 
 # 问题描述
 NGINX 新部署的web  加载静态资源image速度慢的出奇....
-![600](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20231231194146.png)
+![600](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20231231194146.png)
 
 # 问题解决
 web多且>1M, 大图片未压缩，拖慢了web 在浏览器的加载速度

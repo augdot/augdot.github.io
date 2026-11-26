@@ -26,7 +26,7 @@ excerpt: 使用Log4j2 常用配置细节说明，以及SpringBoot集成方法。
 <PatternLayout pattern = "%highlight{%d [%t] %-5level: %msg%n%throwable}{STYLE=Logback}" />
 ```
 日志输出效果:
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20220712162439.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20220712162439.png)
 
 # 定义logger
 - 控制某个Class Path下的Logger Level和输出

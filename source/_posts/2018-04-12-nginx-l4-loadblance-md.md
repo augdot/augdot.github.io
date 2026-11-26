@@ -15,7 +15,7 @@ excerpt:  总结Nginx Stream进行反向代理实现负载均衡，以及配置�
 
 ## 需求
 使用Nginx Stream实现反向代理（通信协议：TCP），并结合DNS、keepalived 和VIP ，实现Nginx Stream的多活和高可用。
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200814175544.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200814175544.png)
 
 ## 实现与配置
 ### Nginx Stream 安装
@@ -60,7 +60,7 @@ iptables -t mangle -A PREROUTING -d 10.224.18.34 -dport 9443 -j TEE --gateway 10
 
 #### Stream A/B测试
 将流量进行切分，执行A/B测试的场景。
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200814172223.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200814172223.png)
 
 配置文件：
 ```bash
@@ -111,7 +111,7 @@ server {
     ssl_session_timeout 4h;
 }
 ```
-* 可能涉及配置证书等操作，请参照[HTTP2 TLS加密通信理解与应用](https://ordiy.github.io/2020-01-01-tls-truststores-md/)
+* 可能涉及配置证书等操作，请参照[HTTP2 TLS加密通信理解与应用](https://augdot.github.io/2020-01-01-tls-truststores-md/)
 * 跟多配置信息[ngx_stream_ssl_module](http://nginx.org/en/docs/stream/ngx_stream_ssl_module.html)
 
 
@@ -146,7 +146,7 @@ upstream {
 
 ### 配置多活
 使用keepalive 配置多活，这里keepalived + VIP + DNS 实现多活，整个逻辑和实现如下图
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200817100506.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200817100506.png)
 - 安装于配置[keepalived multiple vips](https://access.redhat.com/discussions/3007011)
 
 
@@ -191,7 +191,7 @@ Nginx Stram 性能测试：
 备注：这里没有测试到Nginx Stream 在以上配置和场景下可以承载流量的最大值，结合社区的资料估计在15W+ 
 ```
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200817102547.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200817102547.png)
 - 备注：在TCP 反向代理上，HaProxy 在性能方面更有优势
 
 ### 参考  

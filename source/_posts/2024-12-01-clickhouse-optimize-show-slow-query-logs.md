@@ -92,7 +92,7 @@ order by query_total desc , avg_duration_ms desc
 
 - 效果展示
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503282031457.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503282031457.png)
 
 
 - 参考

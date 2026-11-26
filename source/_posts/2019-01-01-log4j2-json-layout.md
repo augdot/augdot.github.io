@@ -107,7 +107,7 @@ public class LogJsonTest {
     </Appenders>
 
     <Loggers>
-    <Logger name="com.github.ordiy" level="debug" additivity="false">
+    <Logger name="com.github.augdot" level="debug" additivity="false">
         <AppenderRef ref="console"/>
     </Logger>
     <Root level="debug">
@@ -120,8 +120,8 @@ public class LogJsonTest {
 - json 日志输出格式
 
 ```json
-{"thread":"main","level":"ERROR","loggerName":"com.github.ordiy.LogJsonTest","message":"error cause:","thrown":{"commonElementCount":0,"localizedMessage":"hello i am fool","message":"hello i am fool","name":"java.lang.RuntimeException","extendedStackTrace":"java.lang.RuntimeException: hello i am fool\n\tat com.github.ordiy.LogJsonTest.main(LogJsonTest.java:24) [classes/:?]\n"},"endOfBatch":false,"loggerFqcn":"org.apache.logging.log4j.spi.AbstractLogger","instant":{"epochSecond":1594867434,"nanoOfSecond":597759000},"contextMap":{"hello":"world"},"threadId":1,"threadPriority":5,"source":{"class":"com.github.ordiy.LogJsonTest","method":"main","file":"LogJsonTest.java","line":26,"classLoaderName":"app"},"project":"spring-cloud-app-demo"}
-{"thread":"main","level":"INFO","loggerName":"com.github.ordiy.LogJsonTest","message":"demo str:com.github.ordiy.LogJsonTest$Demo@18cebaa5","endOfBatch":false,"loggerFqcn":"org.apache.logging.log4j.spi.AbstractLogger","instant":{"epochSecond":1594867434,"nanoOfSecond":611577000},"contextMap":{"hello":"world"},"threadId":1,"threadPriority":5,"source":{"class":"com.github.ordiy.LogJsonTest","method":"main","file":"LogJsonTest.java","line":29,"classLoaderName":"app"},"project":"spring-cloud-app-demo"}
+{"thread":"main","level":"ERROR","loggerName":"com.github.augdot.LogJsonTest","message":"error cause:","thrown":{"commonElementCount":0,"localizedMessage":"hello i am fool","message":"hello i am fool","name":"java.lang.RuntimeException","extendedStackTrace":"java.lang.RuntimeException: hello i am fool\n\tat com.github.augdot.LogJsonTest.main(LogJsonTest.java:24) [classes/:?]\n"},"endOfBatch":false,"loggerFqcn":"org.apache.logging.log4j.spi.AbstractLogger","instant":{"epochSecond":1594867434,"nanoOfSecond":597759000},"contextMap":{"hello":"world"},"threadId":1,"threadPriority":5,"source":{"class":"com.github.augdot.LogJsonTest","method":"main","file":"LogJsonTest.java","line":26,"classLoaderName":"app"},"project":"spring-cloud-app-demo"}
+{"thread":"main","level":"INFO","loggerName":"com.github.augdot.LogJsonTest","message":"demo str:com.github.augdot.LogJsonTest$Demo@18cebaa5","endOfBatch":false,"loggerFqcn":"org.apache.logging.log4j.spi.AbstractLogger","instant":{"epochSecond":1594867434,"nanoOfSecond":611577000},"contextMap":{"hello":"world"},"threadId":1,"threadPriority":5,"source":{"class":"com.github.augdot.LogJsonTest","method":"main","file":"LogJsonTest.java","line":29,"classLoaderName":"app"},"project":"spring-cloud-app-demo"}
 ```
 
 ### json layout 配置说明
@@ -134,7 +134,7 @@ JsonLayout可以使用`compact` `locationInfo` 等配置输出格式和内容,�
                         objectMessageAsJsonObject="true">
 ```
 json 输出格式及备注：
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200716104713.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200716104713.png)
 
 
 
@@ -217,14 +217,14 @@ private static Logger log = LogManager.getLogger(LogJsonTest.class);
 
 - Json日志输出文件示例：
 ```
-{"thread":"main","level":"INFO","loggerName":"com.github.ordiy.LogJsonTest","message":"demo str:[]","endOfBatch":false,"loggerFqcn":"org.apache.logging.log4j.spi.AbstractLogger","instant":{"epochSecond":1594888243,"nanoOfSecond":231053000},"threadId":1,"threadPriority":5,"project":"spring-cloud-app-demo","timestamp":"2020-07-16T16:30:42.913+0800","parent":"world","span":"world-span","user":"world-user","trace":"world-trace","index":"spring-cloud-app-demo-2020-07-16","line_number":""}
+{"thread":"main","level":"INFO","loggerName":"com.github.augdot.LogJsonTest","message":"demo str:[]","endOfBatch":false,"loggerFqcn":"org.apache.logging.log4j.spi.AbstractLogger","instant":{"epochSecond":1594888243,"nanoOfSecond":231053000},"threadId":1,"threadPriority":5,"project":"spring-cloud-app-demo","timestamp":"2020-07-16T16:30:42.913+0800","parent":"world","span":"world-span","user":"world-user","trace":"world-trace","index":"spring-cloud-app-demo-2020-07-16","line_number":""}
 ```
 进行pretty 优化展示后的格式：
 ```
 {
    "thread":"main",
    "level":"INFO",
-   "loggerName":"com.github.ordiy.LogJsonTest",
+   "loggerName":"com.github.augdot.LogJsonTest",
    "message":"demo str:[]",
    "endOfBatch":false,
    "loggerFqcn":"org.apache.logging.log4j.spi.AbstractLogger",
@@ -306,7 +306,7 @@ public class StreamGobbler implements Runnable{
 `spring cloud sleuth`默认的 Trace日志默认使用的是`slf4j`在`MDC`中保存的`traceID`等信息，  `log4j2 jsonLayout` 处理`MDC`，会存在兼容性问题。(貌似可以通过重新实现 `JsonLayout`解决该问题，可以参照[log4j2-logstash-layout](https://github.com/vy/log4j2-logstash-layout)的实现)
 
 - 代码地址
-[https://github.com/ordiy/demo-project/tree/master/test-log4j2-json-layout](https://github.com/ordiy/demo-project/tree/master/test-log4j2-json-layout)
+[https://github.com/augdot/demo-project/tree/master/test-log4j2-json-layout](https://github.com/augdot/demo-project/tree/master/test-log4j2-json-layout)
 
 
 # 参考

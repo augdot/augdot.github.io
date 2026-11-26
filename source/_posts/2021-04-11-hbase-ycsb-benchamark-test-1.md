@@ -155,10 +155,10 @@ $ nohup ./bin/ycsb run hbase2 -P workloads/workloadm -jvm-args='-XX:+UseG1GC -Xm
 ```
 
 测试机器负载：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210521135955.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210521135955.png)
 
 QPS 监控:
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210521140105.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210521140105.png)
 
 ## 执行测试B-读20%写80%
 ```javascript
@@ -361,34 +361,34 @@ $ nohup ./bin/ycsb run hbase2 -P workloads/workloadj_uniform -jvm-args='-XX:+Use
 ---------
 
  测试结果-汇总表：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210521140743.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210521140743.png)
 
 \
  图表表示(不包含 uniform分布)：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210521140842.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210521140842.png)
 
 
 ## 测试总结
 - 从上图可以看出 HBase的GET 读操作是主要的性能瓶颈，主要是收到`BlockCache Hit `Ratio和`Disk IOPS` 的影响：
 
 RegionServer Hit Ratio :
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210521142441.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210521142441.png)
 一个机器的最大内存是64G，分配给RegionServer 的BlockCache L1 总量是12G，集群RegionServer L1 Cache总共35G(12G * 3节点), 能够缓存的数据量有限。
 测试中 GET RPC 的BlockCache Hit Ratio 一直在50%左右（和生产环境接近)，还有50% 的 RPC 请求需要到HDFS存储中访问数据(需要读磁盘），导致latency较大，成为限制QPS提升的瓶颈。
 
 关于Disk IO ，磁盘最大OPS：`1K OPS`左右,如图：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210521145029.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210521145029.png)
 机器最大IOPS： 机器有10个挂载，单个HDD盘的读写 `150IOPS`左右，所以` 10挂载 * 150 IOPS = 1.5K OPS `,从监控看磁盘OPS基本已经达到上限。
 
 - 相对与zipfian分布的测试，uniform分布下，Hbase 读取性能还要下降2/3 。 
 这是由于zipfian分布下存在热数据,`YCSB paper` 中zipfian与uniform对比见:
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210521144127.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210521144127.png)
 *注意：图片涞源,https://labs.yahoo.com/news/yahoo-cloud-serving-benchmark/
 
 # 总结
 在机器环境不变的情况下，通过提前表的StoreFileSize,可以有效提高表的吞吐量：
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210521144838.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210521144838.png)
 *图片涞源：Surbhi Kochhar,https://blog.cloudera.com/hbase-performance-testing-using-ycsb/
 这个图展示了：缓存命中率接近99％(40G数据，cache 命中率100%），并且大多数工作负载数据在缓存中可用，因此延迟要低得多。相比之下，对于1TB数据集，由于必须从HDFS存储访问HFile数据，因此缓存命中率约为85％。
 

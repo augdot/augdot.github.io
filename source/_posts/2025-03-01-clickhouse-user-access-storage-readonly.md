@@ -27,7 +27,7 @@ Code: 495. DB::Exception: Received from localhost:9000. DB::Exception: There was
 
 
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/2024/202503311130156.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/2024/202503311130156.png)
 
 
 # 原因

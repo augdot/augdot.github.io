@@ -30,7 +30,7 @@ IDC 自建私有云 , 物理机数量 1000+, 数据总量60P左右
 
 # 排查问题
 - nanmenode 提示miss block
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_202212161534960.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_202212161534960.png)
 
 - 获取missing block 列表
 ```javascript
@@ -61,7 +61,7 @@ blk_8321645613	/user/hive/warehouse/....
 ```
 cat 1215-miss-block.txt |  awk  '{print $2}' | awk -F'/' '{ print $1"/"$2"/"$3"/"$4"/"$5"/"$6"/"$7 }' | sort | uniq 
 ```
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_202212161538519.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_202212161538519.png)
 
 
 # 后续

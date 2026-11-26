@@ -5,7 +5,7 @@ categories: [AI_ML]
 tags: [AI Agent, MCP, n8n, LangGraph, Architecture]
 ---
 
-在 AI 代理（Agent）与模型上下文协议（MCP）飞速发展的今天，如何选择合适的实现架构已成为决定项目上限的关键。本文基于 **Watadot Studio** 的最新项目 [enso-climate-agent-mcp-comparison](https://github.com/ordiy/enso-climate-agent-mcp-comparison)，深度拆解三种主流架构的实战经验与决策逻辑。
+在 AI 代理（Agent）与模型上下文协议（MCP）飞速发展的今天，如何选择合适的实现架构已成为决定项目上限的关键。本文基于 **Watadot Studio** 的最新项目 [enso-climate-agent-mcp-comparison](https://github.com/augdot/enso-climate-agent-mcp-comparison)，深度拆解三种主流架构的实战经验与决策逻辑。
 
 <!-- more -->
 
@@ -52,7 +52,7 @@ tags: [AI Agent, MCP, n8n, LangGraph, Architecture]
 
 ## 📚 References
 - [Kaggle: Measuring Progress Toward AGI](https://www.kaggle.com/competitions/kaggle-measuring-agi)
-- [Project Repo: ENSO Climate Agent Comparison](https://github.com/ordiy/enso-climate-agent-mcp-comparison)
+- [Project Repo: ENSO Climate Agent Comparison](https://github.com/augdot/enso-climate-agent-mcp-comparison)
 - [DeepMind: Levels of AGI Framework](https://arxiv.org/abs/2311.02462)
 
 ---

@@ -14,14 +14,14 @@ excerpt: 使用贝利-波尔温-普劳夫公式、贝拉公式、Chudnovsky算�
 翻译自[calculate-pi-with-python](http://blog.recursiveprocess.com/2013/03/14/calculate-pi-with-python/)
 # 计算圆周率
 ## 贝利-波尔温-普劳夫公式(Bailey–Borwein–Plouffe formula)方法
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200722214711.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200722214711.png)
 
 ## [Bellard’s formula 公式](http://en.wikipedia.org/wiki/Bellard%27s_formula)
 
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200722214538.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200722214538.png)
 
 ## [Chudnovsky algorithm 算法](http://en.wikipedia.org/wiki/Chudnovsky_algorithm)
-![images](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20200722214555.png)
+![images](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20200722214555.png)
 
 
 # 代码实现

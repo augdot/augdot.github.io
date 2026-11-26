@@ -15,7 +15,7 @@ excerpt: 使用HAProxy2.x解决多协议反向代理以及TLS加密传输，以�
 ## 需求
 
 在防火墙严格限定机器外网端口的情况下，使用HAProxy实现对支持对HTTPS/SSH/FTP的代理需求，实际场景：
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20210825120341.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20210825120341.png)
 
 - 环境信息
 ```

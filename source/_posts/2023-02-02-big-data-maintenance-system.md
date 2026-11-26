@@ -16,7 +16,7 @@ excerpt: 通过对大数据系统的运行状态信息的监控，可以保证�
   -  prometheusManager平台开发（监控节点管理，告警规则配置，支持api外部调用）
   -  grafana可视化面板配置（主机，核心组件面板配置）
   
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20240819162926.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20240819162926.png)
 
 
 # 各大数据集群监控参数
@@ -26,7 +26,7 @@ excerpt: 通过对大数据系统的运行状态信息的监控，可以保证�
   -  jmx_exporter、prometheus_export版本测试调研
   -  测试接入监控对集群的影响
 
-![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20240819163101.png)
+![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20240819163101.png)
 
 
 # 部署和上线
@@ -35,10 +35,10 @@ excerpt: 通过对大数据系统的运行状态信息的监控，可以保证�
 1. 集群所有节点分发jmx监控配置（节点信息已通过版本化管理) (ansible script + jar package)
 2. 集群角色配置监控参数
  * CDH cluster config jmx_prometheus
-  ![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20240819163310.png)
+  ![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20240819163310.png)
 
   * HDP cluster config jmx_prometheus
-   ![](https://raw.githubusercontent.com/ordiy/study_notes/master/res/image/node_image/blog_20240819163433.png)
+   ![](https://raw.githubusercontent.com/augdot/study_notes/master/res/image/node_image/blog_20240819163433.png)
 
 3. 重启
   根据集群的SOP操作指引，灰度重启各集群的各类服务节点。
