@@ -143,7 +143,6 @@ permalink_defaults:
 ##next theme config
 social:
   GitHub: https://github.com/augdot || fab fa-github
-  E-Mail: mailto:chenpx1224@gmail.com || fa fa-envelope
 
 mediumzoom: false
 
