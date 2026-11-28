@@ -211,7 +211,7 @@ $ openssl x509 -in cacert.pem -noout -subject -nameopt RFC2253
 ```
 输出内容：
 ```shell script
-subject=emailAddress=ordiymaster@hotmail.com,CN=ZiBoMonten,OU=section,O=ShenZhen ZiBoMonten Tech.Ltd,L=ShenZhen,ST=GuangDong,C=CN
+subject=emailAddress=[redacted],CN=ZiBoMonten,OU=section,O=ShenZhen ZiBoMonten Tech.Ltd,L=ShenZhen,ST=GuangDong,C=CN
 ```
 
 #### 查看签署的证书
